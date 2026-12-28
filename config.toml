@@ -1,0 +1,15 @@
+# Shipped default configuration for audio-transcriber.
+#
+# Precedence (highest first): CLI flags (--model) -> environment variables
+# (WHISPER_MODEL, PORT, OUTPUT_DIR) -> this file -> built-in defaults.
+
+# Default Whisper model. Resolved as a file name inside the models/ directory
+# unless it is a path. Downloaded automatically on first use (T03).
+model = "ggml-base.multilingual"
+
+# Default port the web server listens on.
+port = 8080
+
+# Default directory for generated artifacts (transcription.txt, subtitles.srt,
+# subtitles.vtt). %USERPROFILE% is expanded at load time.
+output_dir = '%USERPROFILE%\Audio Transcriber\generated'

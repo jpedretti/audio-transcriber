@@ -1,0 +1,8 @@
+# Rust build artifacts
+/target
+
+# Downloaded Whisper models (ggml binaries)
+models/*.bin
+
+# Generated transcription outputs (when the output dir points inside the repo)
+generated/
